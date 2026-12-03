@@ -4,7 +4,9 @@
 
 With this plugin, the dragged window follows your cursor from its center. Other tiles move aside as you drag, so you can see the layout take shape before you release the mouse.
 
-![How a midpoint swap differs from inserting at an edge](docs/drag-behavior.svg)
+![Before and after: stock Hyprland compared with live drag previews](docs/hypr-live-drag-demo.gif)
+
+[View the static diagram](docs/drag-behavior.svg)
 
 ## How it works
 
