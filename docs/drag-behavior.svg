@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 255" width="760" height="255" role="img" aria-labelledby="title description">
+  <title id="title">Swap at the midpoint. Insert at an edge.</title>
+  <desc id="description">In the left panel the dragged tile crosses the midpoint of a neighboring tile and the two trade slots. In the right panel the dragged tile moves to the top edge and takes a new slot above the neighboring tile.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" viewBox="0 0 8 6">
+      <path d="M0 0 8 3 0 6Z" fill="#a9bdcb"/>
+    </marker>
+  </defs>
+  <rect width="760" height="255" rx="16" fill="#101922"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="24" y="35" font-size="13" font-weight="700" letter-spacing="1.5" fill="#6ee7d5">01 / MIDPOINT</text>
+    <text x="24" y="62" font-size="21" font-weight="700" fill="#f5f8fa">Swap two tiles</text>
+    <text x="404" y="35" font-size="13" font-weight="700" letter-spacing="1.5" fill="#6ee7d5">02 / EDGE</text>
+    <text x="404" y="62" font-size="21" font-weight="700" fill="#f5f8fa">Insert above a tile</text>
+    <g stroke="#2d4251" fill="#182633">
+      <rect x="24" y="83" width="145" height="120" rx="8"/>
+      <rect x="211" y="83" width="145" height="120" rx="8"/>
+      <rect x="404" y="83" width="145" height="120" rx="8"/>
+      <rect x="591" y="83" width="145" height="120" rx="8"/>
+    </g>
+    <g fill="#42647b">
+      <rect x="99" y="93" width="60" height="100" rx="5"/>
+      <rect x="221" y="93" width="60" height="100" rx="5"/>
+      <rect x="479" y="93" width="60" height="100" rx="5"/>
+      <rect x="601" y="140" width="125" height="53" rx="5"/>
+    </g>
+    <g fill="#6ee7d5">
+      <rect x="34" y="93" width="60" height="100" rx="5"/>
+      <rect x="286" y="93" width="60" height="100" rx="5"/>
+      <rect x="414" y="93" width="60" height="100" rx="5"/>
+      <rect x="601" y="93" width="125" height="42" rx="5"/>
+    </g>
+    <path d="M129 101V185" stroke="#d1e1eb" stroke-dasharray="4 4"/>
+    <path d="M484 115H534" stroke="#d1e1eb" stroke-dasharray="4 4"/>
+    <path d="M178 143H201 M558 143H581" stroke="#a9bdcb" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="24" y="233" font-size="13" fill="#c3d1db">Cross the dotted line to swap.</text>
+    <text x="404" y="233" font-size="13" fill="#c3d1db">Hover by the edge to preview the split.</text>
+  </g>
+</svg>
