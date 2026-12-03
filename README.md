@@ -43,6 +43,10 @@ Run `hyprctl reload` and look for `live-drag` in `hyprctl plugin list`.
 
 This is an experimental plugin for Dwindle. It hooks internal Hyprland functions and rejects an incompatible build. After updating Hyprland, rebuild with the installed headers using `make -B`; source changes may also be needed. To disable it, remove `require("live-drag")` from your config and reload Hyprland.
 
+## Feedback
+
+This was vibe-coded with Codex and refined by trying it on a real desktop. If you find a bug, a drag that feels off, or a layout the plugin handles poorly, please [open an issue](https://github.com/Nikita-Lartsyn/hypr-live-drag/issues/new). Include your Hyprland version, how the windows were arranged, and where you dragged. A short clip is welcome if you have one.
+
 ## License
 
 [BSD 3-Clause](LICENSE)
