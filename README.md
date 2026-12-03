@@ -8,6 +8,10 @@ With this plugin, the dragged window follows your cursor from its center. Other 
 
 [View the static diagram](docs/drag-behavior.svg)
 
+## Why I made it
+
+When I picked up a tiled window in Hyprland, the one next to it would expand into the empty space, then shrink again when I dropped the window. That quick stretch and snap back sometimes felt jarring. I wanted the neighboring window to stay put until I moved close enough to show where the dragged window would land.
+
 ## How it works
 
 - **Swap at the midpoint.** Drag across the middle of a neighboring tile to trade places. Keep holding the mouse and drag back across the other tile's midpoint to swap back.
